@@ -5,7 +5,7 @@
 
 This repository provides the official implementation of **MsLW: A Unified Multi-step Watermark Embedding Framework for Latent Diffusion Models**.
 
-> 📄 **Publication:** IEEE Transactions on Circuits and Systems for Video Technology (T-CSVT), **Early Access**, 2026. [https://doi.org/10.1109/TCSVT.2026.3724144](https://doi.org/10.1109/TCSVT.2026.3724144)
+> 📄 **Publication:** IEEE Transactions on Circuits and Systems for Video Technology (T-CSVT), , vol.36, no.12, pp.19236–19243, 2026.[https://doi.org/10.1109/TCSVT.2026.3724144](https://doi.org/10.1109/TCSVT.2026.3724144)
 
 ## 🖼️ Visual Results
 
