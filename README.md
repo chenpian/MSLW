@@ -121,11 +121,11 @@ If you find this repository useful, please cite the paper and give the repositor
 @ARTICLE{MsLW,
   author={Chen, Peian and Su, Wenkang and Zhang, Jian and Duan, Rui and Zhu, Tong and Zhou, Zhili},
   journal={IEEE Transactions on Circuits and Systems for Video Technology}, 
-  title={MsLW: A Unified Multi-step Watermarking Framework for Latent Diffusion Models}, 
+  title={MsLW: A Unified Multi-Step Watermarking Framework for Latent Diffusion Models}, 
   year={2026},
-  volume={},
-  number={},
-  pages={1-1},
+  volume={36},
+  number={12},
+  pages={19236-19243},
   doi={10.1109/TCSVT.2026.3724144}
 }
 ```
